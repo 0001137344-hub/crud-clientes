@@ -1,1 +1,131 @@
-<p>modal-form-user works!</p>
+<div class="container">
+    <h1 class="titulo">Cadastro de Clientes</h1>
+    <h2 class="subtitulo">Preencha o formulario com dados do clientes</h2>
+
+    <!-- area de formulario -->
+    <form class="row" [formGroup]="formUser">
+        <div class="col-12">
+            <!-- inseriros inputs @angular -->
+            <!-- angular material -->
+
+            <!-- cpf -->
+            <div class="row">
+                <div class="col-6">
+                    <mat-form-field class="example-full-width">
+                        <mat-label> CPF</mat-label>
+                        <input type="text" matInput formUser="CPF" placeholder="000.000.000.00">
+                        @if (formUser.controls['name'].valid) {
+                        <mat-error>CPF inválido</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+                <div class="col-6">
+                <!-- nome -->
+                    <mat-form-field class="example-full-width">
+                        <mat-label>Nome</mat-label>
+                        <input type="text" matInput formUser="name" placeholder="Nome do Cliente">
+                        @if (formUser.controls['name'].valid) {
+                        <mat-error>Digite um nome valido</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                <!-- email -->
+                    <mat-form-field class="example-full-width">
+                        <mat-label>E-mail</mat-label>
+                        <input type="E-mail" matInput formUser="Email" placeholder="Email@">
+                        @if (formUser.controls['email'].valid) {
+                        <mat-error>Digite um email valido</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+
+                <div class="col-6">
+                    <!-- telefone -->
+                    <mat-form-field class="example-full-width">
+                        <mat-label>telefone</mat-label>
+                        <input type="telefone" matInput formUser="telefone" placeholder="Telefone">
+                        @if (formUser.controls['email'].valid) {
+                        <mat-error>Digite um telefone valido</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-6">
+                <!-- cep -->
+                    <mat-form-field class="example-full-width">
+                        <mat-label>Cep</mat-label>
+                        <input type="Cep" matInput formUser="Cep" placeholder="Cep">
+                        @if (formUser.controls['email'].valid) {
+                        <mat-error>informe o Cep</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+
+                <div class="col-6">
+                    <!-- rua -->
+                    <mat-form-field class="example-full-width">
+                        <mat-label>rua</mat-label>
+                        <input type="Rua" matInput formUser="rua" placeholder="Rua">
+                        @if (formUser.controls['rua'].valid) {
+                        <mat-error>Informe a rua</mat-error>
+                        }
+                    </mat-form-field>
+                </div>
+            </div>
+
+                <div class="row">
+                    <div class="col-6">
+                    <!-- num -->
+                        <mat-form-field class="example-full-width">
+                            <mat-label>num</mat-label>
+                            <input type="Num" matInput formUser="num" placeholder="Num">
+                            @if (formUser.controls['num'].valid) {
+                            <mat-error>informe o num</mat-error>
+                            }
+                        </mat-form-field>
+                    </div>
+
+                    <div class="col-6">
+                    <!-- compl -->
+                        <mat-form-field class="example-full-width">
+                            <mat-label>compl</mat-label>
+                            <input type="compl" matInput formUser="compl" placeholder="Compl">
+                            @if (formUser.controls['compl'].valid) {
+                            <mat-error>compl</mat-error>
+                            }
+                        </mat-form-field>
+                    </div>
+                </div>
+
+                <div class="row">
+                <!-- bairro -->
+                    <div class="col-6">
+                        <mat-form-field class="example-full-width">
+                        <mat-label>Bairro</mat-label>
+                        <input type="Bairro" matInput formUser="bairro" placeholder="Bairro">
+                        @if (formUser.controls['bairro'].valid) {
+                        <mat-error>bairro</mat-error>
+                                }
+                        </mat-form-field>
+                    </div>
+
+                    <div class="col-6">
+                        <!-- estado -->
+                        <mat-form-field class="example-full-width">
+                            <mat-label>Estado</mat-label>
+                            <input type="estado" matInput formUser="estado" placeholder="Estado">
+                            @if (formUser.controls['estado'].valid) {
+                            <mat-error>estado</mat-error>
+                            }
+                        </mat-form-field>
+                    </div>
+                </div>
+        </div>
+    </form>
+</div>
